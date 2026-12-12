@@ -1,0 +1,9 @@
+openai>=1.0.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+gTTS>=2.5.0
+moviepy==1.0.3
+Pillow>=10.0.0
+replicate>=0.25.0
+numpy<2.0
+streamlit>=1.39.0
